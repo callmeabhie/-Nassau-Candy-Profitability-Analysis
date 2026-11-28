@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Private datasets
+data/
+*.xlsx
+*.xls
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+Order ID,Order Date,Division,Product Name,Sales,Units,Gross Profit,Cost,Region,Ship Mode
+ORD-001,2025-01-05,Chocolate,Example Chocolate Bar,1200,100,360,840,North,Standard
+ORD-002,2025-01-06,Sugar,Example Candy,850,170,170,680,South,Express
+ORD-003,2025-02-07,Other,Example Drink,500,50,125,375,West,Standard
+ORD-004,2025-02-10,Chocolate,Example Truffle,1500,100,525,975,East,Express
